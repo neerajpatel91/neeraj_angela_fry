@@ -1,0 +1,8 @@
+slot	day	start	end	type
+A	Mon	07:30	08:15	eval
+B	Mon	08:30	09:15	ortho
+C	Mon	09:30	10:15	sports
+D	Wed	07:30	08:15	post-op
+E	Wed	08:30	09:15	ortho
+F	Fri	13:00	13:45	follow-up
+G	Fri	14:00	14:45	sports

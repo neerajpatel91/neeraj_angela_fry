@@ -1,0 +1,13 @@
+Id,Name,AccountType,AccountSubType,CurrentBalance,Active,Classification,Description
+1,Operating Checking,Bank,Checking,7320.55,true,Asset,Primary academy checking at Golden State Credit Union
+2,Roots Dues Income,Income,ServiceFeeIncome,0.00,true,Revenue,Monthly membership and drop-in income
+3,Lease Expense,Expense,RentOrLeaseOfBuildings,0.00,true,Expense,Studio lease at 1615 Broadway
+4,Insurance Expense,Expense,Insurance,0.00,true,Expense,General liability premium
+5,Equipment and Supplies,Expense,SuppliesMaterials,0.00,true,Expense,"Mats, uniforms, training equipment"
+6,Payroll - Instructors,Expense,PayrollExpenses,0.00,true,Expense,Co-instructor stipends
+7,Merchant Fees,Expense,BankCharges,0.00,true,Expense,Card processing fees
+8,Sales Tax Payable,Other Current Liability,SalesTaxPayable,312.40,true,Liability,Collected sales tax owed
+9,Prepaid Insurance,Other Current Asset,PrepaidExpenses,360.00,true,Asset,Insurance paid in advance
+10,Petty Cash,Bank,CashOnHand,184.25,true,Asset,Door cash float for drop-ins
+20,Roots Equipment and Ceremony Fund,Other Current Asset,OtherCurrentAssets,1920.00,true,Asset,"Dedicated fund for belt ceremony equipment, uniforms, and supplies. As of 2026-10-11."
+21,Roots Belt Fund (closed 2024),Other Current Asset,OtherCurrentAssets,410.00,false,Asset,Closed prior fund retained for history only

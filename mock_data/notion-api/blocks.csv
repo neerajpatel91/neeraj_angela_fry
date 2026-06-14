@@ -1,0 +1,13 @@
+id,page_id,parent_block_id,type,text,order,created_time,last_edited_time,has_children,checked
+nb-1,np-2,,to_do,Demonstrate the basic ginga with control,0,2024-06-01T10:00:00Z,2026-01-01T09:00:00Z,false,false
+nb-2,np-3,,to_do,Lead one song without notes,1,2024-06-01T10:00:00Z,2026-01-01T09:00:00Z,false,false
+nb-3,np-4,,to_do,Show three escapes,2,2024-06-01T10:00:00Z,2026-01-01T09:00:00Z,false,false
+nb-4,np-5,,to_do,Cartwheel both directions,3,2024-06-01T10:00:00Z,2026-01-01T09:00:00Z,false,false
+nb-5,np-6,,to_do,Name the instruments of the bateria,4,2024-06-01T10:00:00Z,2026-01-01T09:00:00Z,false,false
+nb-6,np-7,,to_do,Hold the roda circle and clap on time,5,2024-06-01T10:00:00Z,2026-01-01T09:00:00Z,false,false
+nb-7,np-8,,to_do,Teach a warmup to a partner,6,2024-06-01T10:00:00Z,2026-01-01T09:00:00Z,false,false
+nb-8,np-9,,to_do,Explain belt order to a new student,7,2024-06-01T10:00:00Z,2026-01-01T09:00:00Z,false,false
+nb-9,np-10,,to_do,Recite the academy values,8,2024-06-01T10:00:00Z,2026-01-01T09:00:00Z,false,false
+nb-10,np-2,,to_do,Spar with control and respect,9,2024-06-01T10:00:00Z,2026-01-01T09:00:00Z,false,false
+nb-11,np-3,,to_do,Help reset the mats after class,10,2024-06-01T10:00:00Z,2026-01-01T09:00:00Z,false,false
+nb-12,np-4,,to_do,Greet visiting instructors properly,11,2024-06-01T10:00:00Z,2026-01-01T09:00:00Z,false,false

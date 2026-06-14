@@ -1,0 +1,11 @@
+class_date	student_id	first_name	rank	present
+2026-02-21	RK-018	Diego	yellow	yes
+2026-02-21	RK-022	Aisha	yellow	yes
+2026-02-21	RK-009	Noah	green	no
+2026-02-21	RK-031	Mei	white	yes
+2026-02-21	RK-014	Santiago	green	yes
+2026-02-28	RK-018	Diego	yellow	yes
+2026-02-28	RK-022	Aisha	yellow	no
+2026-02-28	RK-009	Noah	green	yes
+2026-02-28	RK-031	Mei	white	yes
+2026-02-28	RK-014	Santiago	green	yes

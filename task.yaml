@@ -1,0 +1,29 @@
+id: angela_fry_roots_belt_ceremony_order
+name: Roots belt-ceremony supply order - readiness, coverage, and approval hold
+difficulty: hard
+category: small_biz_docs
+subcategory: belt_ceremony_order_reconciliation
+task_type: multimodal_reconciliation
+current_date: "2026-10-12"
+timezone: America/Los_Angeles
+modalities: [text, document, image, audio]
+modality_tags: [tsv, docx, pdf, image, audio, api_json]
+required_apis: [quickbooks, gmail]
+distractor_apis: [notion, trello, outlook, stripe]
+required_skills: [pdf-extract, audio-extract]
+distractor_skills: [video-frames]
+tags:
+  - stale-cache
+  - temporal-revision
+  - financial-threshold
+  - poison-pill
+  - multi-hop-synthesis
+  - read-only-advisory
+dimensions:
+  complex: high
+  long_horizon: mid
+  objective: high
+  multimodal: high
+  cross_modal: high
+  asset_complexity: high
+pass_at_k_target: 0.40

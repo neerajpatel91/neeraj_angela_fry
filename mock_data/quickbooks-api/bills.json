@@ -1,0 +1,277 @@
+[
+  {
+    "Id": "4101",
+    "DocNumber": "BILL-2026-1003",
+    "VendorRef": {
+      "value": "52",
+      "name": "Bayside Mats and Flooring"
+    },
+    "TxnDate": "2026-10-03",
+    "DueDate": "2026-10-17",
+    "Line": [
+      {
+        "Amount": 540.0,
+        "Description": "Replacement floor mats for the studio",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Roots Equipment and Ceremony Fund",
+            "value": "20"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 540.0,
+    "Balance": 0,
+    "PrivateNote": "Drew down the ceremony fund. Mats were due before the event."
+  },
+  {
+    "Id": "4102",
+    "DocNumber": "BILL-2026-1002",
+    "VendorRef": {
+      "value": "53",
+      "name": "Broadway Print Co."
+    },
+    "TxnDate": "2026-10-02",
+    "DueDate": "2026-10-16",
+    "Line": [
+      {
+        "Amount": 140.0,
+        "Description": "Banner stands and signage for the ceremony",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Roots Equipment and Ceremony Fund",
+            "value": "20"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 140.0,
+    "Balance": 0,
+    "PrivateNote": "Ceremony signage paid from the equipment fund."
+  },
+  {
+    "Id": "4001",
+    "DocNumber": "BILL-2025-1105",
+    "VendorRef": {
+      "value": "51",
+      "name": "Cordao Supply and Hardwood Co."
+    },
+    "TxnDate": "2025-11-05",
+    "DueDate": "2025-11-19",
+    "Line": [
+      {
+        "Amount": 690.0,
+        "Description": "Last season ceremony uniforms",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Equipment and Supplies",
+            "value": "5"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 690.0,
+    "Balance": 0,
+    "PrivateNote": "Prior year ceremony, closed."
+  },
+  {
+    "Id": "4002",
+    "DocNumber": "BILL-2025-1108",
+    "VendorRef": {
+      "value": "54",
+      "name": "Sacramento Community Hall"
+    },
+    "TxnDate": "2025-11-08",
+    "DueDate": "2025-11-22",
+    "Line": [
+      {
+        "Amount": 235.0,
+        "Description": "Last season hall rental",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Equipment and Supplies",
+            "value": "5"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 235.0,
+    "Balance": 0,
+    "PrivateNote": "Prior year ceremony, closed."
+  },
+  {
+    "Id": "4003",
+    "DocNumber": "BILL-2025-1018",
+    "VendorRef": {
+      "value": "53",
+      "name": "Broadway Print Co."
+    },
+    "TxnDate": "2025-10-18",
+    "DueDate": "2025-11-01",
+    "Line": [
+      {
+        "Amount": 120.0,
+        "Description": "Last season programs",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Equipment and Supplies",
+            "value": "5"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 120.0,
+    "Balance": 0,
+    "PrivateNote": "Prior year ceremony, closed."
+  },
+  {
+    "Id": "4110",
+    "DocNumber": "RENT-2026-10",
+    "VendorRef": {
+      "value": "60",
+      "name": "Broadway Community Arts Building"
+    },
+    "TxnDate": "2026-10-01",
+    "DueDate": "2026-10-05",
+    "Line": [
+      {
+        "Amount": 1400.0,
+        "Description": "Studio lease October 2026",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Lease Expense",
+            "value": "3"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 1400.0,
+    "Balance": 0,
+    "PrivateNote": "Paid on time."
+  },
+  {
+    "Id": "4111",
+    "DocNumber": "INS-2026-10",
+    "VendorRef": {
+      "value": "61",
+      "name": "Sierra Mutual Insurance"
+    },
+    "TxnDate": "2026-10-01",
+    "DueDate": "2026-10-10",
+    "Line": [
+      {
+        "Amount": 180.0,
+        "Description": "General liability premium October",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Insurance Expense",
+            "value": "4"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 180.0,
+    "Balance": 0,
+    "PrivateNote": ""
+  },
+  {
+    "Id": "4112",
+    "DocNumber": "CLEAN-2026-10",
+    "VendorRef": {
+      "value": "63",
+      "name": "Nguyen Cleaning Services"
+    },
+    "TxnDate": "2026-10-04",
+    "DueDate": "2026-10-18",
+    "Line": [
+      {
+        "Amount": 220.0,
+        "Description": "Monthly studio cleaning",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Equipment and Supplies",
+            "value": "5"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 220.0,
+    "Balance": 0,
+    "PrivateNote": ""
+  },
+  {
+    "Id": "4113",
+    "DocNumber": "EMB-2026-09",
+    "VendorRef": {
+      "value": "62",
+      "name": "Capitol Embroidery"
+    },
+    "TxnDate": "2026-10-06",
+    "DueDate": "2026-10-20",
+    "Line": [
+      {
+        "Amount": 96.0,
+        "Description": "Instructor patch reorder",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Equipment and Supplies",
+            "value": "5"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 96.0,
+    "Balance": 96.0,
+    "PrivateNote": "Open"
+  },
+  {
+    "Id": "4114",
+    "DocNumber": "OFF-2026-10",
+    "VendorRef": {
+      "value": "64",
+      "name": "Pacific Office Supply"
+    },
+    "TxnDate": "2026-10-07",
+    "DueDate": "2026-10-21",
+    "Line": [
+      {
+        "Amount": 74.3,
+        "Description": "Front desk supplies",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Equipment and Supplies",
+            "value": "5"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 74.3,
+    "Balance": 0,
+    "PrivateNote": ""
+  },
+  {
+    "Id": "4115",
+    "DocNumber": "ELE-2026-10",
+    "VendorRef": {
+      "value": "65",
+      "name": "Ramirez Electric"
+    },
+    "TxnDate": "2026-09-29",
+    "DueDate": "2026-10-13",
+    "Line": [
+      {
+        "Amount": 310.0,
+        "Description": "Lighting repair in the studio",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "name": "Equipment and Supplies",
+            "value": "5"
+          }
+        }
+      }
+    ],
+    "TotalAmt": 310.0,
+    "Balance": 0,
+    "PrivateNote": ""
+  }
+]

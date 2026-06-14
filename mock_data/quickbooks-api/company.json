@@ -1,0 +1,31 @@
+{
+  "CompanyInfo": {
+    "CompanyName": "Roots Martial Arts Academy",
+    "LegalName": "Roots Martial Arts Academy",
+    "CompanyAddr": {
+      "Line1": "1615 Broadway",
+      "City": "Sacramento",
+      "CountrySubDivisionCode": "CA",
+      "PostalCode": "95818"
+    },
+    "Email": {
+      "Address": "angela.fry@voissync.ai"
+    },
+    "PrimaryPhone": {
+      "FreeFormNumber": "(916) 555-0250"
+    },
+    "FiscalYearStartMonth": "January",
+    "Country": "US",
+    "IndustryType": "Sports & Recreation",
+    "NameValue": [
+      {
+        "Name": "OwnerName",
+        "Value": "Angela Fry"
+      }
+    ],
+    "MetaData": {
+      "CreateTime": "2018-08-02T09:00:00-07:00",
+      "LastUpdatedTime": "2026-10-11T17:30:00-07:00"
+    }
+  }
+}

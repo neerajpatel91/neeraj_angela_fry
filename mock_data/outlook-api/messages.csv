@@ -1,0 +1,11 @@
+id,subject,from_name,from_address,to_name,to_address,body_preview,content_type,is_read,importance,received_date
+om-1,Interdisciplinary case meeting,Anita Larson,anita.larson@sequoiarehab.org,Angela Fry,angela.fry@sequoiarehab.org,Case conference moved to Wednesday 8 am.,text,false,normal,2026-10-06
+om-2,EMR change window,Sequoia IT,it@sequoiarehab.org,PT Team,ptteam@sequoiarehab.org,Charting system maintenance Friday night.,text,true,normal,2026-10-05
+om-3,PTO balance,BambooHR,noreply@sequoiarehab.org,Angela Fry,angela.fry@sequoiarehab.org,Your PTO balance updated for the quarter.,text,true,low,2026-10-02
+om-4,Continuing ed catalog,Pacific Crest CE,ce@pacificcrest.edu,Angela Fry,angela.fry@sequoiarehab.org,Spring manual therapy courses are open.,text,false,normal,2026-10-13
+om-5,Referral update,Front Desk,frontdesk@sequoiarehab.org,Angela Fry,angela.fry@sequoiarehab.org,Two new shoulder referrals this week.,text,false,normal,2026-10-09
+om-6,Parking permit,Facilities,facilities@sequoiarehab.org,Staff,staff@sequoiarehab.org,Renew your garage permit by month end.,text,true,low,2026-10-03
+om-7,Flu clinic,HR,hr@sequoiarehab.org,Staff,staff@sequoiarehab.org,On-site flu shots available next week.,text,true,normal,2026-10-07
+om-8,Schedule swap,Dani Brooks,dani.brooks@sequoiarehab.org,Angela Fry,angela.fry@sequoiarehab.org,Can you cover Thursday afternoon.,text,false,normal,2026-10-10
+om-9,Equipment service,Biomed,biomed@sequoiarehab.org,PT Team,ptteam@sequoiarehab.org,Traction unit serviced and returned.,text,true,low,2026-10-01
+om-10,Quarterly metrics,Anita Larson,anita.larson@sequoiarehab.org,PT Team,ptteam@sequoiarehab.org,Clinic visit numbers for the quarter attached.,text,false,normal,2026-10-04

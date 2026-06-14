@@ -1,0 +1,25 @@
+id,customer,amount,currency,status,paid,refunded,amount_refunded,description,payment_intent,created
+ch_3000,cus_200,85.00,usd,succeeded,true,false,0.00,Roots membership dues,pi_3000,2026-10-01
+ch_3001,cus_201,85.00,usd,succeeded,true,false,0.00,Roots membership dues,pi_3001,2026-10-03
+ch_3002,cus_202,65.00,usd,succeeded,true,false,0.00,Roots membership dues,pi_3002,2026-10-05
+ch_3003,cus_203,85.00,usd,succeeded,true,false,0.00,Roots membership dues,pi_3003,2026-10-07
+ch_3004,cus_204,15.00,usd,succeeded,true,false,0.00,Drop-in class,pi_3004,2026-10-09
+ch_3005,cus_205,85.00,usd,succeeded,true,false,0.00,Roots membership dues,pi_3005,2026-10-11
+ch_3006,cus_206,65.00,usd,succeeded,true,false,0.00,Roots membership dues,pi_3006,2026-10-13
+ch_3007,cus_207,85.00,usd,succeeded,true,false,0.00,Roots membership dues,pi_3007,2026-10-15
+ch_3008,cus_208,15.00,usd,succeeded,true,false,0.00,Drop-in class,pi_3008,2026-10-17
+ch_3009,cus_209,85.00,usd,succeeded,true,false,0.00,Roots membership dues,pi_3009,2026-10-19
+ch_3010,cus_210,85.00,usd,succeeded,true,false,0.00,Roots membership dues,pi_3010,2026-10-21
+ch_3011,cus_211,65.00,usd,succeeded,true,false,0.00,Roots membership dues,pi_3011,2026-10-23
+ch_3012,cus_212,15.00,usd,succeeded,true,false,0.00,Drop-in class,pi_3012,2026-10-25
+ch_3013,cus_213,85.00,usd,succeeded,true,false,0.00,Roots membership dues,pi_3013,2026-10-01
+ch_3014,cus_200,85.00,usd,succeeded,true,false,0.00,Roots membership dues,pi_3014,2026-10-03
+ch_3015,cus_201,65.00,usd,succeeded,true,false,0.00,Roots membership dues,pi_3015,2026-10-05
+ch_3016,cus_202,85.00,usd,succeeded,true,false,0.00,Roots membership dues,pi_3016,2026-10-07
+ch_3017,cus_203,15.00,usd,succeeded,true,false,0.00,Drop-in class,pi_3017,2026-10-09
+ch_3018,cus_204,85.00,usd,succeeded,true,false,0.00,Roots membership dues,pi_3018,2026-10-11
+ch_3019,cus_205,65.00,usd,succeeded,true,false,0.00,Roots membership dues,pi_3019,2026-10-13
+ch_3020,cus_206,85.00,usd,succeeded,true,false,0.00,Roots membership dues,pi_3020,2026-10-15
+ch_3021,cus_207,15.00,usd,succeeded,true,false,0.00,Drop-in class,pi_3021,2026-10-17
+ch_3022,cus_208,85.00,usd,succeeded,true,false,0.00,Roots membership dues,pi_3022,2026-10-19
+ch_3023,cus_209,65.00,usd,succeeded,true,false,0.00,Roots membership dues,pi_3023,2026-10-21

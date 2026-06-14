@@ -1,0 +1,3 @@
+id,name,desc,closed,id_organization,url,member_ids
+tb-1,Belt Ceremony Planning,Tasks for the November ceremony,false,org-roots,https://trello.example/b/tb-1,angela;tomas
+tb-2,Academy Ops,General studio operations,false,org-roots,https://trello.example/b/tb-2,angela

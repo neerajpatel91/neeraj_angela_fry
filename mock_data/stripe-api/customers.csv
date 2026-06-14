@@ -1,0 +1,15 @@
+id,name,email,description,currency,delinquent,balance,created,phone
+cus_200,Diaz Family,family0@example.com,Roots student family,usd,false,0.00,2024-09-01,(916) 555-1000
+cus_201,Okafor Family,family1@example.com,Roots student family,usd,false,0.00,2024-09-01,(916) 555-1001
+cus_202,Nguyen Family,family2@example.com,Roots student family,usd,false,0.00,2024-09-01,(916) 555-1002
+cus_203,Patel Family,family3@example.com,Roots student family,usd,false,0.00,2024-09-01,(916) 555-1003
+cus_204,Sorensen Family,family4@example.com,Roots student family,usd,false,0.00,2024-09-01,(916) 555-1004
+cus_205,Reyes Family,family5@example.com,Roots student family,usd,false,0.00,2024-09-01,(916) 555-1005
+cus_206,Kim Family,family6@example.com,Roots student family,usd,false,0.00,2024-09-01,(916) 555-1006
+cus_207,Abara Family,family7@example.com,Roots student family,usd,false,0.00,2024-09-01,(916) 555-1007
+cus_208,Lindqvist Family,family8@example.com,Roots student family,usd,false,0.00,2024-09-01,(916) 555-1008
+cus_209,Munoz Family,family9@example.com,Roots student family,usd,false,0.00,2024-09-01,(916) 555-1009
+cus_210,Tran Family,family10@example.com,Roots student family,usd,false,0.00,2024-09-01,(916) 555-1010
+cus_211,Cohen Family,family11@example.com,Roots student family,usd,false,0.00,2024-09-01,(916) 555-1011
+cus_212,Silva Family,family12@example.com,Roots student family,usd,false,0.00,2024-09-01,(916) 555-1012
+cus_213,Park Family,family13@example.com,Roots student family,usd,false,0.00,2024-09-01,(916) 555-1013

@@ -1,0 +1,13 @@
+id,name,desc,id_board,id_list,pos,due,closed,member_ids,labels
+tc-1,Book the community hall,Confirm the morning slot,tb-1,list-todo,100,2026-10-22,false,angela,logistics
+tc-2,Confirm final headcount,Tally students and guests,tb-1,list-todo,200,2026-10-30,false,tomas,logistics
+tc-3,Order training staffs and uniforms,Place the supplier order once approved,tb-1,list-todo,300,2026-10-24,false,angela,supplies
+tc-4,Print programs,Send proof to the printer,tb-1,list-doing,400,2026-11-05,false,angela,supplies
+tc-5,Plan the kids demonstration,Short sequence for the kids block,tb-1,list-doing,500,2026-11-08,false,tomas,program
+tc-6,Set up the bateria,Tune and assign instruments,tb-1,list-todo,600,2026-11-13,false,tomas,program
+tc-7,Send invitations,Mail to visiting instructors,tb-1,list-done,700,2026-10-15,true,angela,comms
+tc-8,Ceremony day run of show,Finalize the order of events,tb-1,list-todo,800,2026-11-14,false,angela,program
+tc-9,Restock front desk,"Pens, forms, water",tb-2,list-todo,100,2026-10-26,false,angela,ops
+tc-10,Schedule mat deep clean,Before the ceremony,tb-2,list-todo,200,2026-11-09,false,angela,ops
+tc-11,Update class playlist,Refresh for the season,tb-2,list-todo,300,2026-10-28,false,angela,ops
+tc-12,Confirm photographer,Ferreira family as last year,tb-1,list-doing,900,2026-11-01,false,tomas,comms
